@@ -397,7 +397,7 @@ class Comparacion(Escena):
         pw = c.ancho * (0.47 if not horizontal else 0.46)
         self.paneles, self.encab, self.puntos = [], [], []
         cols = [c.st["acentos"][1], c.st["acentos"][2]] if c.estilo != "comic" else [c.st["acentos"][1], c.st["acentos"][2]]
-        size = c.fs(48)
+        size = c.fs(38 if c.estilo == "pixel" else 48)
         for i, lado in enumerate(lados):
             fx = dict(c.st["tarjeta_texto"])
             fx["color"] = cols[i]
@@ -408,7 +408,9 @@ class Comparacion(Escena):
             self.encab.append(tx.bloque(c.estilo, lado.get("titulo", ""), c.fs(54), pw * 0.84, fx=fx))
             pts = []
             for ptxt in lado.get("puntos", [])[:5]:
-                pts.append(tx.bloque(c.estilo, "• " + ptxt, size, pw * 0.8, fx=c.st["tarjeta_texto"], alinear="izquierda"))
+                toks = tx.tokens(ptxt, c.st["mayusculas"]) or [("", False)]
+                toks[0] = ("• " + toks[0][0], toks[0][1])  # la viñeta nunca queda sola en una línea
+                pts.append(tx.bloque(c.estilo, None, size, pw * 0.8, fx=c.st["tarjeta_texto"], alinear="izquierda", toks=toks))
             self.puntos.append(pts)
         alturas = [self.encab[i].shape[0] + sum(p.shape[0] * 0.95 + 8 * u for p in self.puntos[i]) + 90 * u for i in range(2)]
         ph = min(c.mh * 0.95, max(max(alturas), c.mh * 0.45))
