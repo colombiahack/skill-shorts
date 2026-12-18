@@ -1,0 +1,11 @@
+{
+  "titulo": "3 trucos para *dormir* mejor",
+  "estilo": "neon",
+  "mascota": "fantasma",
+  "escenas": [
+    {"tipo": "gancho", "texto": "¿No puedes *dormir*?", "narracion": "¿Te cuesta dormir? Prueba estos tres trucos."},
+    {"tipo": "lista", "titulo": "Esta *noche*", "items": ["Apaga pantallas 1 hora antes", "Cuarto fresco y oscuro", "Misma hora cada día"], "narracion": "Apaga las pantallas una hora antes, mantén tu cuarto fresco y oscuro, y acuéstate a la misma hora cada día."},
+    {"tipo": "personaje", "titulo": "Tu cuerpo *aprende*", "narracion": "Tu cuerpo aprende el ritmo y en una semana lo notarás."},
+    {"tipo": "cierre", "narracion": "Guárdalo para esta noche y sígueme para más."}
+  ]
+}

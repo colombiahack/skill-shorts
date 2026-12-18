@@ -1,0 +1,11 @@
+{
+  "titulo": "El *primer* videojuego",
+  "estilo": "pixel",
+  "mascota": "robot",
+  "escenas": [
+    {"tipo": "gancho", "texto": "¿Cuál fue el *primer* videojuego?", "narracion": "¿Cuál fue el primer videojuego de la historia?"},
+    {"tipo": "dato", "valor": "1958", "etiqueta": "Tennis for Two", "narracion": "En mil novecientos cincuenta y ocho nació Tennis for Two, en un osciloscopio."},
+    {"tipo": "comparacion", "titulo": "Antes y *ahora*", "izquierda": {"titulo": "1958", "puntos": ["Un punto", "Sin color"]}, "derecha": {"titulo": "Hoy", "puntos": ["Mundos 3D", "Millones de jugadores"]}, "narracion": "Pasamos de un punto sin color a mundos tres D con millones de jugadores."},
+    {"tipo": "cierre", "texto": "¡Sígueme para *más* historia gamer!", "narracion": "Sígueme para más historia gamer."}
+  ]
+}

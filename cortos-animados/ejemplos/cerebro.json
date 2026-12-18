@@ -1,0 +1,13 @@
+{
+  "titulo": "Tu *cerebro* gasta más de lo que crees",
+  "estilo": "minimal",
+  "formato": "9:16",
+  "mascota": "blob",
+  "escenas": [
+    {"tipo": "gancho", "texto": "¿Tu *cerebro* gasta tanta energía?", "narracion": "¿Sabías que tu cerebro gasta muchísima energía, aunque estés quieto?"},
+    {"tipo": "dato", "valor": "20%", "etiqueta": "de la energía de tu cuerpo", "narracion": "Usa cerca del veinte por ciento de toda la energía de tu cuerpo."},
+    {"tipo": "lista", "titulo": "Por eso *cuídalo* así", "items": ["Duerme siete horas o más", "Toma agua durante el día", "Camina diez minutos"], "narracion": "Para cuidarlo: duerme siete horas o más, toma agua durante el día y camina al menos diez minutos."},
+    {"tipo": "comparacion", "titulo": "Pequeños cambios", "izquierda": {"titulo": "Antes", "puntos": ["Cansancio", "Poca memoria"]}, "derecha": {"titulo": "Después", "puntos": ["Más energía", "Mejor foco"]}, "narracion": "Pasas del cansancio y la poca memoria, a tener más energía y mejor foco."},
+    {"tipo": "cierre", "texto": "¡Sígueme para *más* datos!", "narracion": "Sígueme para más datos curiosos como este."}
+  ]
+}

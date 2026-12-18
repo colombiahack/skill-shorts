@@ -1,0 +1,12 @@
+{
+  "titulo": "¿Por qué los *gatos* ronronean?",
+  "estilo": "comic",
+  "mascota": "gato",
+  "escenas": [
+    {"tipo": "gancho", "texto": "¿Por qué los gatos *ronronean*?", "narracion": "¿Por qué los gatos ronronean? No es solo porque estén felices."},
+    {"tipo": "personaje", "titulo": "Es un *motor* interno", "narracion": "El ronroneo nace en la laringe, que vibra entre veinticinco y ciento cincuenta veces por segundo."},
+    {"tipo": "lista", "titulo": "Lo usan para…", "items": ["Pedir comida", "Calmarse", "Sanar más rápido"], "narracion": "Lo usan para pedir comida, para calmarse cuando tienen miedo y hasta para sanar más rápido."},
+    {"tipo": "dato", "valor": "150", "etiqueta": "vibraciones por segundo", "narracion": "Hasta ciento cincuenta vibraciones por segundo."},
+    {"tipo": "cierre", "texto": "¡Comparte con un *amante* de los gatos!", "narracion": "Compártelo con alguien que ame a los gatos."}
+  ]
+}
