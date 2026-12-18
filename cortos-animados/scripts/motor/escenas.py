@@ -402,7 +402,9 @@ class Comparacion(Escena):
             fx = dict(c.st["tarjeta_texto"])
             fx["color"] = cols[i]
             if c.estilo == "neon":
+                fx["color"] = mezcla(cols[i], (255, 255, 255), 0.6)
                 fx["color_brillo"] = cols[i]
+                fx["brillo"] = 0.08
             self.encab.append(tx.bloque(c.estilo, lado.get("titulo", ""), c.fs(54), pw * 0.84, fx=fx))
             pts = []
             for ptxt in lado.get("puntos", [])[:5]:
